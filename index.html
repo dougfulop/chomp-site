@@ -6,10 +6,24 @@
 <link rel="icon" href="./assets/chomp.png"><link rel="apple-touch-icon" href="./assets/chomp.png"><link rel="stylesheet" href="./assets/site.css">
 <meta name="twitter:card" content="summary_large_image"><meta property="og:image:alt" content="Chomp highlights the bar in conditional probability and reads it as given."></head><body><nav aria-label="Chomp"><a class="brand" href="./"><img src="./assets/chomp.png" alt="" width="48" height="48">Chomp</a><a href="./support/">Support</a><a href="./privacy/">Privacy</a></nav><main><div class="hero"><div><small>Chomp for iPhone</small><h1>Listen to papers.<br><em>Even the math.</em></h1>
 <p>Tap a word in a PDF and start listening there. Chomp reads AI research, equations and web articles aloud on your iPhone.</p>
-<a class="action" href="support/">How to get started →</a></div>
+<a class="action" href="#demo">See it on iPhone Duo ↓</a></div>
 <aside><img src="assets/given.png" width="1600" height="900" alt="Chomp reads P(A | B) as P of A given B. The vertical bar and the word given are highlighted in yellow."></aside></div>
-<div class="features"><section><h2>Slow down for the math</h2><p>Listen to the prose at 3× and the equations at 2×. Switch to Visuals for a closer look at the figure you’re hearing about.</p></section>
+<section class="tour" id="demo" aria-label="Chomp on iPhone Duo">
+<div class="tour-copy"><small>On iPhone Duo</small><h2>Keep the paper <br>in view.</h2><div role="group" aria-label="Select a view of the paper" class="switches">
+<button type="button" aria-pressed="true" data-file="lead">Equations</button>
+<button type="button" aria-pressed="false" data-file="plot">Figures</button>
+<button type="button" aria-pressed="false" data-file="flowing">Full page</button>
+<button type="button" aria-pressed="false" data-file="dim">Dark mode</button></div>
+<p aria-live="polite" id="detail">See the original equation up close. The highlight moves with the voice, one symbol at a time.</p>
+<a href="./support/">How to get started →</a></div>
+<div class="screen"><img id="view" src="./assets/lead.webp" width="960" height="1397" alt="Equation 5 of Direct Preference Optimization with beta highlighted."></div>
+</section>
+<script>
+const detail={lead:['See the original equation up close. The highlight moves with the voice, one symbol at a time.','Equation 5 of Direct Preference Optimization with beta highlighted.'],plot:['Follow the figure as it comes up. Browse ahead, then jump back to the one you’re hearing about.','Two plots from Figure 2 appear side by side in Visuals.'],flowing:['Tap a word to start there. Follow the highlight on the same page, with the author’s layout intact.','The original PDF shows section 4 and its equations.'],dim:['Switch to white text on black when you want to read in low light.','An enlarged probability equation rendered in white on black.']};
+const buttons=document.querySelectorAll('.switches button'),image=document.querySelector('#view');
+buttons.forEach(button=>button.addEventListener('click',()=>{let key=button.dataset.file;buttons.forEach(b=>b.setAttribute('aria-pressed',String(button===b)));image.src='./assets/'+key+'.webp';image.alt=detail[key][1];document.querySelector('#detail').textContent=detail[key][0]}))
+</script><div class="features"><section><h2>Slow down for the math</h2><p>Listen to the prose at 3× and the equations at 2×. Switch to Visuals for a closer look at the figure you’re hearing about.</p></section>
 <section><h2>Hear it in your voice</h2><p>Choose a Premium or Enhanced voice. On supported iPhones, set up Personal Voice in Settings and give Chomp permission to read in your own voice.</p></section>
 <section><h2>Keep your papers private</h2><p>Speech and analysis run on your iPhone. Chomp has no accounts or document server. Downloads and web imports contact their sources.</p></section></div>
-<p class="source">Looking for a paper to try? Open <a href="https://arxiv.org/abs/2305.18290v3">Direct Preference Optimization</a> by Rafael Rafailov and colleagues (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>) and share the PDF to Chomp.</p></main>
+<p class="source">The screenshots show highlighted excerpts from <a href="https://arxiv.org/abs/2305.18290v3">Direct Preference Optimization</a> by Rafael Rafailov and colleagues (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>) with the original layout. Share the PDF to Chomp to try it yourself.</p></main>
 <footer><span>© 2026 Douglas Fulop</span><a href="./support/">Support</a><a href="./privacy/">Privacy</a><a href="mailto:help@listenchomp.com">help@listenchomp.com</a></footer></body></html>
