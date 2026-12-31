@@ -3,12 +3,88 @@
 <title>Chomp for iPhone · Listen to Papers &amp; PDFs</title><meta name="description" content="Listen to AI research, equations and technical articles. Follow the original PDF as Chomp reads aloud on your iPhone.">
 <meta name="theme-color" content="#fffbf1"><link rel="canonical" href="https://listenchomp.com/">
 <meta property="og:title" content="Chomp for iPhone · Listen to Papers &amp; PDFs"><meta property="og:description" content="Listen to AI research, equations and technical articles. Follow the original PDF as Chomp reads aloud on your iPhone."><meta property="og:image" content="https://listenchomp.com/assets/dpo-preview.png">
-<link rel="icon" href="./assets/chomp.png"><link rel="apple-touch-icon" href="./assets/chomp.png"><link rel="stylesheet" href="./assets/site.css">
-<meta name="twitter:card" content="summary_large_image"><meta property="og:image:alt" content="Equation 5 from Direct Preference Optimization. Chomp reads πref as “reference policy” and Z as “partition function.”"></head><body><nav aria-label="Chomp"><a class="brand" href="./"><img src="./assets/chomp.png" alt="" width="48" height="48">Chomp</a><a href="./support/">Support</a><a href="./privacy/">Privacy</a></nav><main><div class="hero"><div><small>Chomp for iPhone</small><h1>Listen to papers.<br><em>Even the math.</em></h1>
-<p>Read along in the full article as Chomp highlights each word. Switch to Visuals to see formulas and figures full screen.</p>
-<a class="action" href="#demo">See it on iPhone Duo ↓</a></div>
+<link rel="icon" href="./assets/chomp.png"><link rel="apple-touch-icon" href="./assets/chomp.png"><link rel="stylesheet" href="./assets/site.css?v=3">
+<meta name="twitter:card" content="summary_large_image"><meta property="og:image:alt" content="Equation 5 from Direct Preference Optimization. Chomp reads πref as “reference policy” and Z as “partition function.”"></head><body><nav aria-label="Chomp"><a class="brand" href="./"><img src="./assets/chomp.png" alt="" width="48" height="48">Chomp</a><a href="./support/">Support</a><a href="./privacy/">Privacy</a></nav><main><div class="hero"><div><small>Chomp for iPhone</small><h1>Listen to research<br><em>papers and PDFs</em></h1>
+<p>Hear equations in the paper’s own terms. Follow each word on the original page, or see formulas and figures full screen.</p>
+<div class="actions"><a class="action" href="#hearTitle">Hear an example ↓</a><a class="tourLink" href="#demo">See it on iPhone Duo</a></div></div>
 <aside><img src="assets/dpo.png" width="1600" height="900" alt="Equation 5 from Direct Preference Optimization. Chomp reads πref as “reference policy” and Z as “partition function.”"></aside></div>
-<section id="symbols"><h2>Hear what the symbols mean</h2><p>In equation 5 of the DPO paper, <i>π</i><sub>ref</sub> becomes “reference policy” and <i>Z</i> becomes “partition function.” If the author redefines a variable later, Chomp can use its new meaning.</p></section>
+<p class="equation-note">In equation 5 of <a href="https://arxiv.org/abs/2305.18290v3">Direct Preference Optimization</a>, <i>π</i><sub>ref</sub> means “reference policy” and <i>Z</i> means “partition function.”</p>
+<section class="compare" aria-labelledby="hearTitle">
+<div><h2 id="hearTitle">Listen to every <em>formula naturally</em></h2>
+<p>When the author redefines a variable, Chomp can use its new meaning. In <i>Reward and radius</i>, <i>r</i> means reward in the first section and radius in the second. Listen with Variable Names off and on.</p></div>
+<div class="pairs">
+<article data-name="reward"><small>1. The score</small><div class="says"><i>r²</i> <span>“reward squared”</span></div>
+<p aria-live="polite">“Each coin is worth one point. Here r denotes the reward. The score for a round is <b>reward squared.</b>”</p>
+<div><button type="button" aria-label="Listen to the score as symbols" data-take="01-Reward-Symbols" aria-pressed="false">Symbol</button><button type="button" aria-label="Listen to the score with variable names" data-take="02-Reward-Names" aria-pressed="false">Variable name</button></div></article>
+<article data-name="radius"><small>2. The field</small><div class="says"><i>r²</i> <span>“radius squared”</span></div>
+<p aria-live="polite">“Here r denotes the radius. The area of the field is the product of pi and <b>radius squared.</b>”</p>
+<div><button type="button" aria-label="Listen to the field as symbols" data-take="03-Radius-Symbols" aria-pressed="false">Symbol</button><button type="button" aria-label="Listen to the field with variable names" data-take="04-Radius-Names" aria-pressed="false">Variable name</button></div></article>
+</div>
+<audio id="listen-pair" data-base="./assets/" preload="none"></audio><div class="line" role="status">Recorded with Apple’s Ava Premium voice on Mac. Your iPhone may sound different.</div>
+<div class="try"><a href="./assets/Reward-and-Radius.pdf">Open the one-page PDF ↗</a><span>On iPhone, tap Share and choose Chomp to try it yourself.</span></div>
+</section>
+<style>
+.compare{padding:2.3rem 0 2rem;margin:0 auto 1.4rem;color:#122245;text-align:left;overflow:hidden}.compare h2{font-size:clamp(1.85rem,4vw,3rem);line-height:1.07;letter-spacing:-.05em;margin:0 0 .55em}.compare h2 em{color:#b6330e;font:italic 1.04em/1 Georgia;letter-spacing:-.065em}.compare p{max-width:44em;margin:.7em 0 1.4em}
+.pairs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}.pairs article{margin:0;width:100%;display:flex;flex-direction:column;align-items:flex-start;border-radius:1.25em;background:#ffdf96;padding:1.6em}.pairs article+article{background:#dbe7ff}.pairs small{font-size:.79rem;font-weight:600}.pairs p{line-height:1.4;margin:.5rem 0 1.6rem}.pairs article>div:last-child{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:auto}.pairs button{font:600 .88rem -apple-system,BlinkMacSystemFont,sans-serif;min-height:44px;border-radius:30px;background:#fffdf5;color:#101b39;padding:.56em .88em;border:0;cursor:pointer}.pairs button::before{content:"▶";font-size:.84em;margin-right:.42em}.pairs button[aria-pressed=true]{background:#0c193c;color:white}.pairs button[aria-pressed=true]::before{content:"Ⅱ"}.pairs .says{display:flex;align-items:center;gap:1.05rem;margin:.8rem 0 1rem}.says i{font:italic 2.65rem/1 Georgia}.says span{font:600 clamp(1.04rem,2vw,1.44rem)/1.15 -apple-system,BlinkMacSystemFont,sans-serif;letter-spacing:-.033em;border-radius:1.5rem;background:#163ab5;color:white;padding:.55em .8em;position:relative}.says span::before{content:"";position:absolute;bottom:.15em;left:-.25em;width:.9em;height:.8em;background:inherit;clip-path:polygon(100% 0,100% 85%,0 100%,40% 55%)}
+.compare .try{display:flex;gap:.6em 1.35em;flex-wrap:wrap;align-items:baseline;margin-top:1.2em}.compare .try a{font-weight:600}.compare .try span{color:#47546f;font-size:.89rem}.compare .line{font-size:.81rem;margin-top:1.05rem;color:#525971}
+@media(max-width:820px){.pairs{grid-template-columns:1fr}.pairs article{padding:1.1em}.says i{font-size:2.25rem}.pairs button{font-size:.82rem}.pairs .says{gap:.75rem}.says span{font-size:1.07rem}}
+</style>
+<style>
+.compare .pairs article{min-width:0}
+.compare .pairs .says{flex-wrap:wrap}
+.compare .pairs .says span{max-width:100%}
+.compare .pairs p{min-height:2.9em}
+.compare .pairs button[aria-pressed=true]::before{content:"■"}
+.compare .pairs button:focus-visible{outline:3px solid #173ca2;outline-offset:3px}
+.compare .pairs small{letter-spacing:.065em}
+.compare [role=status]{min-height:1.4em}
+@media(max-width:390px){.compare .pairs .says span{font-size:1rem}.pairs article>div:last-child button{padding:.6em .68em}}
+</style>
+<script>
+(() => {
+  const audio = document.querySelector('#listen-pair');
+  const controls = Array.from(document.querySelectorAll('[data-take]'));
+  const note = document.querySelector('.compare [role=status]');
+  const idle = note.textContent;
+  let selection = null;
+  let cycle = 0;
+  function reset() {
+    cycle++;
+    selection = null;
+    audio.pause();
+    for (const b of controls) b.setAttribute('aria-pressed','false');
+    note.textContent = idle;
+  }
+  function failed(ticket) {
+    if (ticket !== cycle) return;
+    reset();
+    note.textContent = 'The recording couldn’t load. Try again, or use the one-page PDF in Chomp.';
+  }
+  for (const button of controls) {
+    button.addEventListener('click', () => {
+      const stopping = selection === button;
+      reset();
+      if (stopping) return;
+      document.querySelector('#preview video')?.pause();
+      const card = button.closest('article');
+      const expanded = button.dataset.take.endsWith('-Names');
+      const label = expanded ? card.dataset.name : 'r';
+      card.querySelector('p b').textContent = label + ' squared.';
+      card.querySelector('.says span').textContent = '“' + label + ' squared”';
+      selection = button;
+      const ticket = cycle;
+      button.setAttribute('aria-pressed','true');
+      note.textContent = 'Playing ' + card.dataset.name + ' with Variable Names ' + (expanded?'on':'off') + '. Tap again to stop.';
+      audio.src = audio.dataset.base + button.dataset.take + '.m4a';
+      audio.onended = () => { if (ticket === cycle && audio.ended) reset(); };
+      audio.onerror = () => { if (audio.error) failed(ticket); };
+      audio.play().catch(() => failed(ticket));
+    });
+  }
+  window.addEventListener('pagehide',reset);
+  document.addEventListener('play',ev => { if (ev.target.tagName === 'VIDEO') reset(); }, true);
+})();
+</script>
 <section class="tour" id="demo" aria-label="Chomp on iPhone Duo">
 <div class="tour-copy"><small>On iPhone Duo</small><h2>See the page <br>or the formula.</h2><div role="group" aria-label="Select a view of the paper" class="switches">
 <button type="button" aria-pressed="true" data-file="lead">Equations</button>
@@ -20,11 +96,11 @@
 <div class="screen"><img id="view" src="./assets/lead.webp" width="960" height="1397" alt="Equation 5 of Direct Preference Optimization with beta highlighted."></div>
 </section>
 <script>
-const detail={lead:['Chomp finds the formulas in your paper. In Visuals, see each one full screen as you listen or swipe through them at your own pace.','Equation 5 of Direct Preference Optimization with beta highlighted.'],plot:['Follow the figure as it comes up. Browse ahead, then jump back to the one you’re hearing about.','Two plots from Figure 2 appear side by side in Visuals.'],flowing:['Read the entire article in Chomp. Tap a word to hear the passage, then follow the highlight on the original page.','The original PDF shows section 4 and its equations.'],dim:['Switch to white text on black when you want to read in low light.','An enlarged probability equation rendered in white on black.']};
+const detail={lead:['Chomp finds the formulas in your paper. In Visuals, see each one full screen as you listen or swipe through them at your own pace.','Equation 5 of Direct Preference Optimization with beta highlighted.'],plot:['Follow the figure as it comes up. Browse ahead, then jump back to the one you’re hearing about.','Two plots from Figure 2 appear side by side in Visuals.'],flowing:['Read the entire article in Chomp. Tap a word to hear the passage, then follow the highlight on the original page.','The original PDF shows section 4 and its equations.'],dim:['Switch to white text on black when you want to read in low light.','An equation shown in white on black.']};
 const buttons=document.querySelectorAll('.switches button'),image=document.querySelector('#view');
 buttons.forEach(button=>button.addEventListener('click',()=>{let key=button.dataset.file;buttons.forEach(b=>b.setAttribute('aria-pressed',String(button===b)));image.src='./assets/'+key+'.webp';image.alt=detail[key][1];document.querySelector('#detail').textContent=detail[key][0]}))
-</script><div class="features"><section><h2>Slow down for the math</h2><p>With adaptive speed, Chomp can read the prose at 3×, slow to 2× for an equation and pick up the pace again afterward.</p></section>
-<section><h2>Hear it in your voice</h2><p>Choose a Premium or Enhanced voice. On supported iPhones, set up Personal Voice in Settings and give Chomp permission to read in your own voice.</p></section>
+</script><div class="features"><section><h2>Slow down for the math</h2><p>With adaptive speed, you can listen to prose at 3×, slow down to 2× for an equation and go right back to 3× when the text continues.</p></section>
+<section><h2>Hear it in your voice</h2><p>Start with a standard voice or download an Enhanced or Premium voice. On supported iPhones, set up Personal Voice in Settings and let Chomp read in your voice.</p></section>
 <section><h2>Keep your papers private</h2><p>Speech and analysis run on your iPhone. Chomp has no accounts or document server. Downloads and web imports contact their sources.</p></section></div>
-<p class="source">The artwork adapts equation 5 and the screenshots show highlighted excerpts from <a href="https://arxiv.org/abs/2305.18290v3">Direct Preference Optimization</a> by Rafael Rafailov and colleagues (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>). Share the PDF to Chomp to try it yourself.</p></main>
+<p class="source">The artwork adapts equation 5 and the screenshots show highlighted excerpts from <a href="https://arxiv.org/abs/2305.18290v3">Direct Preference Optimization</a> by Rafael Rafailov and colleagues (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>). To try it, <a href="https://arxiv.org/pdf/2305.18290v3">open the paper</a> and choose Chomp in the Share menu.</p></main>
 <footer><span>© 2026 Douglas Fulop</span><a href="./support/">Support</a><a href="./privacy/">Privacy</a><a href="mailto:help@listenchomp.com">help@listenchomp.com</a></footer></body></html>
